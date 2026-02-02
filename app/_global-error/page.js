@@ -1,0 +1,11 @@
+var R=require("../../chunks/ssr/[turbopack]_runtime.js")("server/app/_global-error/page.js")
+R.c("server/chunks/ssr/[root-of-the-server]__eccb5247._.js")
+R.c("server/chunks/ssr/match-ai-platform_8f9429a0._.js")
+R.c("server/chunks/ssr/3aee3_next_dist_368a5eb8._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__ff9b0b91._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__14535ca2._.js")
+R.c("server/chunks/ssr/3aee3_next_dist_7fc6756c._.js")
+R.c("server/chunks/ssr/match-ai-platform_src_app_d80576aa._.js")
+R.c("server/chunks/ssr/match-ai-platform__next-internal_server_app__global-error_page_actions_8ed5301e.js")
+R.m(61507)
+module.exports=R.m(61507).exports
